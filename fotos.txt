@@ -1,0 +1,16 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ↻ reserva-claro (se quedó en la pantalla de carga: otra vez)
+  ✓ reserva-claro (49 s) (tardó en salir de la carga)
+  ✓ reserva-abajo-claro (44 s)
+  ✓ reserva-justa-claro (21 s)
+  ✓ calendario-claro (15 s)
+  ✓ apartado-claro (19 s)
+  ✓ reserva-oscuro (11 s)
+  ✓ reserva-abajo-oscuro (12 s)
+  ✓ reserva-justa-oscuro (10 s)
+  ✓ calendario-oscuro (11 s)
+  ✓ apartado-oscuro (13 s)
+  ✓ reserva-hecha-claro (10 s)
+  ✓ calendario-final-claro (11 s)
+  ✓ reserva-letra-maxima (14 s)
+Capturas: 13
