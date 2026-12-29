@@ -1,0 +1,15 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ sala-claro (13 s)
+  ✓ sala-directo-claro (15 s)
+  ✓ sala-oscuro (11 s)
+  ✓ sala-directo-oscuro (15 s)
+  ✓ sala-repeticion-claro (17 s)
+  ✓ sala-propinas-claro (19 s)
+  ✓ sala-gente-claro (23 s)
+  ✓ sala-chat-claro (22 s)
+  ✓ sala-final-claro (16 s)
+  ✓ sala-directo-gente-claro (56 s)
+  ✓ sala-antigua-claro (11 s)
+  ✓ sala-chat-claro (16 s)
+  ✓ sala-letra-maxima (11 s)
+Capturas: 12
