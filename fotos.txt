@@ -1,0 +1,17 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ↻ detalle-claro (se quedó en la pantalla de carga: otra vez)
+  ✓ detalle-claro (57 s) (tardó en salir de la carga)
+  ✓ meses-claro (33 s) (tardó en salir de la carga)
+  ✓ meses-anterior-claro (11 s)
+  ✓ encargos-claro (60 s) (tardó en salir de la carga)
+  ✓ detalle-oscuro (11 s)
+  ✓ meses-oscuro (13 s)
+  ✓ meses-anterior-oscuro (19 s)
+  ✓ encargos-oscuro (41 s) (tardó en salir de la carga)
+  ✓ detalle-abajo-claro (28 s)
+  ✓ detalle-final-claro (18 s)
+  ✓ detalle-plataforma2-claro (13 s)
+  ✓ meses-plataforma1-claro (14 s)
+  ✓ meses-abajo-claro (25 s) (tardó en salir de la carga)
+  ✓ encargos-abajo-claro (12 s)
+Capturas: 14
