@@ -1,0 +1,11 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ cobros-claro (38 s)
+  ✓ cobros-oscuro (49 s)
+  ✓ cobros-adelanto-oscuro (29 s)
+  ✓ cobros-elegido-claro (17 s)
+  ✓ cobros-apartar-claro (11 s)
+  ✓ cobros-abajo-claro (23 s)
+  ✓ cobros-final-claro (12 s)
+  ✓ buscar-claro (7 s)
+  ✓ cobros-letra-maxima (10 s)
+Capturas: 9
