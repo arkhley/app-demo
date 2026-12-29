@@ -1,0 +1,10 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ impuestos-gastos-claro (32 s) (tardó en salir de la carga)
+  ✓ impuestos-ingresos-claro (67 s) (tardó en salir de la carga)
+  ✓ impuestos-contactos-claro (9 s)
+  ✓ impuestos-modelo-claro (16 s)
+  ✓ impuestos-ajustes-claro (12 s)
+  ✓ impuestos-ingreso-claro (15 s)
+  ✓ impuestos-ingresos-oscuro (12 s)
+  ✓ impuestos-gastos-oscuro (14 s)
+Capturas: 8
