@@ -1,0 +1,15 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ tres-perfil-claro (12 s)
+  ✓ tres-plataforma2-claro (50 s)
+  ✓ tres-plataforma1-claro (11 s)
+  ✓ tres-tienda-claro (25 s)
+  ✓ tres-ajustesreserva-claro (11 s)
+  ✓ tres-buscar-claro (12 s)
+  ✓ tres-ingresos-claro (15 s)
+  ✓ tres-hoy-claro (12 s)
+  ✓ tres-estrellas-oscuro (11 s)
+  ✓ tres-perfil-oscuro (25 s)
+  ✓ tres-buscar-oscuro (9 s)
+  ✓ tres-estrellas-noche (13 s)
+  ✓ tres-reserva-letra-maxima (11 s)
+Capturas: 13
