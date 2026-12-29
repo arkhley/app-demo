@@ -1,0 +1,13 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ cuenta-claro (24 s)
+  ✓ cuenta-oscuro (34 s)
+  ✓ cuenta-info-claro (14 s)
+  ✓ cuenta-seguridad-claro (10 s)
+  ✓ cuenta-faceid-claro (11 s)
+  ✓ cuenta-claves-claro (23 s)
+  ✓ cuenta-avisos-claro (20 s)
+  ✓ cuenta-logs-claro (42 s)
+  ✓ cuenta-borrar-claro (21 s)
+  ✓ cuenta-logs-oscuro (23 s)
+  ✓ cuenta-letra-maxima (12 s)
+Capturas: 11
