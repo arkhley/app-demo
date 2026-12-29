@@ -1,0 +1,7 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ pedidos-claro (15 s)
+  ✓ pedidos-ficha-claro (18 s)
+  ✓ pedidos-oscuro (29 s)
+  ✓ pedidos-ficha-oscuro (14 s)
+  ✓ pedidos-nuevo-claro (12 s)
+Capturas: 5
