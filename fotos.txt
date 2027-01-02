@@ -1,0 +1,17 @@
+iPhone 17 Pro Max · com.apple.CoreSimulator.SimRuntime.iOS-26-5
+  ✓ gasto-declararElegir-claro (13 s)
+  ✓ gasto-declararCopiar-claro (15 s)
+  ✓ gasto-declarar-claro (23 s)
+  ✓ gasto-declararBien-claro (104 s)
+  ✓ gasto-declararMal-claro (22 s)
+  ✓ gasto-cuentaWeb-claro (13 s)
+  ✓ gasto-gastos-claro (24 s)
+  ✓ monedero-claro (9 s)
+  ✓ monederocaptura-claro (12 s)
+  ✓ gasto-declarar-final-claro (24 s)
+  ✓ monedero-oscuro (9 s)
+  ✓ monederocaptura-oscuro (11 s)
+  ✓ gasto-declararMal-oscuro (15 s)
+  ✓ gasto-declararCopiar-oscuro (13 s)
+  ✓ gasto-gastos-oscuro (13 s)
+Capturas: 15

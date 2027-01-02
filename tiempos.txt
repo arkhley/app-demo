@@ -1,0 +1,4 @@
+inicio 1798847244
+xcodegen 1798847301
+simulador 1798847470
+capturas 1798848123
